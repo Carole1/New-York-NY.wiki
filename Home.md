@@ -1,0 +1,6 @@
+Welcome to the New-York-NY wiki!
+Work and Life in New York, NY....
+
+Please People, write me tips.....
+With best Regards
+Carole1
